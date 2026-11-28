@@ -1,0 +1,8 @@
+SIRUP version used for these analyses: v1.0.0
+
+  https://github.com/hoehnlab/SIRUP.git
+
+Check out the tag and point SIRUP_PATH (config.sh) at the clone:
+
+  git clone https://github.com/hoehnlab/SIRUP.git
+  git -C SIRUP checkout v1.0.0

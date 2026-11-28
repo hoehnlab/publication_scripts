@@ -1,0 +1,7 @@
+dataset	batch_or_library	rad_fastq	compressed_bytes
+KH01	110ng	preprocessing_rad/thymus_rad_demux/rad/KH01__110ng__pass/KH01__110ng__pass.fq.gz	4451948878
+KH01	54ng	preprocessing_rad/thymus_rad_demux/rad/KH01__54ng__pass/KH01__54ng__pass.fq.gz	2257948079
+KH01	62ng_withLIB	preprocessing_rad/thymus_rad_demux/rad/KH01__62ng_withLIB__pass/KH01__62ng_withLIB__pass.fq.gz	193000506
+KH02	110ng	preprocessing_rad/thymus_rad_demux/rad/KH02__110ng__pass/KH02__110ng__pass.fq.gz	5578291578
+KH02	54ng	preprocessing_rad/thymus_rad_demux/rad/KH02__54ng__pass/KH02__54ng__pass.fq.gz	2794971988
+KH02	62ng_withLIB	preprocessing_rad/thymus_rad_demux/rad/KH02__62ng_withLIB__pass/KH02__62ng_withLIB__pass.fq.gz	234825300

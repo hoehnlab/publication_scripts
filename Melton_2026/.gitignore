@@ -1,0 +1,19 @@
+# Raw data (download from GEO) and run logs
+raw_data
+logs/
+
+# Large objects that the scripts regenerate
+*.sirup.rds
+*processed_seurat.rds
+*.h5ad
+*.mtx
+*.mtx.gz
+*.fasta
+!fig_4_bcr/inputs/imgt/*.fasta
+fig_4_bcr/inputs/processed_objects/
+processing_thymus/input_tables/
+**/work_*/
+**/tmp/
+__pycache__/
+.Rhistory
+.done/
